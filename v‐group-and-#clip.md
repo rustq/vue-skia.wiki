@@ -8,3 +8,6 @@
 
 * 并且每个 shape 都实现了对这个 context 带来污染的额外读写
   * [soft-skia/src/shape.rs#L211](https://github.com/rustq/vue-skia/blob/0.0.4/soft-skia/src/shape.rs#L211)
+
+* invert clip 是直接用的 tiny_skia 的 Mask invert
+  * [soft-skia/src/provider.rs#L126-L128](https://github.com/rustq/vue-skia/blob/0.0.4/soft-skia/src/provider.rs#L126-L128)
